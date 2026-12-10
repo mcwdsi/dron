@@ -372,6 +372,7 @@ CHEBI:135772	meclocycline	29418
 CHEBI:135787	fluclorolone acetonide	190410
 CHEBI:135791	prednicarbate	34369
 CHEBI:135793	barnidipine	39879
+CHEBI:135799	tebipenem pivoxil	2750185
 CHEBI:135802	tritoqualine	38810
 CHEBI:135810	atrasentan	2710449
 CHEBI:135811	pinaverium	33724
@@ -575,6 +576,7 @@ CHEBI:16449	alanine	426
 CHEBI:16454	pantothenate	62400
 CHEBI:16464	salicyl alcohol	1363054
 CHEBI:16480	nitric oxide	7442
+CHEBI:16521	lanosterol	1442199
 CHEBI:165211	Benzyl salicylate	1362907
 CHEBI:16526	carbon dioxide	2034
 CHEBI:16581	pregnenolone	114052
@@ -2348,6 +2350,7 @@ CHEBI:67121	nitroxoline	31901
 CHEBI:6715	medroxyprogesterone	6691
 CHEBI:6717	mefenamic acid	257844
 CHEBI:6722	megestrol	6703
+CHEBI:67249	N-acetylcarnosine	1796119
 CHEBI:6741	meloxicam	41493
 CHEBI:6746	menadiol	29491
 CHEBI:6752	Mepenzolate	107770
@@ -2518,12 +2521,14 @@ CHEBI:74669	1,2-dioleoyl-sn-glycero-3-phosphocholine	1424656
 CHEBI:746859	travoprost	283809
 CHEBI:746867	Remibrutinib	2724365
 CHEBI:746908	lurbinectedin	2374729
+CHEBI:746946	daraxonrasib	2750155
 CHEBI:7470	Naphazoline	7247
 CHEBI:747008	Finerenone	2562811
 CHEBI:747127	gepotidacin	2709212
 CHEBI:747211	arimoclomol	2694283
 CHEBI:747212	tradipitant	2739506
 CHEBI:747213	aficamten	2731469
+CHEBI:747259	camizestrant	2752682
 CHEBI:747294	Oliceridine	2392230
 CHEBI:747353	darolutamide	2180325
 CHEBI:747369	islatravir	2741688
@@ -3156,6 +3161,7 @@ CHEBI:756746	onasemnogene abeparvovec	2170226
 CHEBI:756755	apple juice	1358965
 CHEBI:756757	orange juice	1358966
 CHEBI:756785	heme arginate	26506
+CHEBI:756963	brepocitinib	2751486
 CHEBI:756989	baloxavir marboxil	2099995
 CHEBI:756995	ibrexafungerp	2560213
 CHEBI:756998	mavacamten	2600867
@@ -3291,6 +3297,7 @@ CHEBI:759262	sunvozertinib	2719226
 CHEBI:75955	copper(II) oxide	21837
 CHEBI:7596	nitroprusside	7476
 CHEBI:759626	vanzacaftor	2701431
+CHEBI:759642	sonrotoclax	2750247
 CHEBI:759752	damoctocog alfa pegol	2055655
 CHEBI:759759	albutrepenonacog alfa	1743992
 CHEBI:759773	autologous cultured chondrocytes	1000589
@@ -3589,7 +3596,7 @@ CHEBI:86463	potassium aluminium sulfate	54989
 CHEBI:86471	pyrite	35098
 CHEBI:86477	sodium sulfite	36723
 CHEBI:8654	pyrantel	8984
-CHEBI:86567	4-methoxyacetophenone	2612428
+CHEBI:86567	4'-methoxyacetophenone	2612428
 CHEBI:8665	Pyridostigmine	9000
 CHEBI:8673	pyrimethamine	9010
 CHEBI:8687	pyrvinium	35163
@@ -6848,3 +6855,4 @@ DRON:01094793	influenza A virus (H5N8) antigen	2743197
 DRON:01096789	hypromellose 2208 (1500 MPA.S)	2395758
 DRON:01098986	C9-11 pareth-8	1424458
 DRON:01101652	hydrogenated rapeseed oil	1440247
+DRON:01103944	polyquaternium-7 (76-24 acrylamide-dadmac; 120 kD)	1314324

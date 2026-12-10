@@ -8,13 +8,12 @@ Prefix(rdf:=<http://www.w3.org/1999/02/22-rdf-syntax-ns#>)
 Prefix(xml:=<http://www.w3.org/XML/1998/namespace>)
 Prefix(xsd:=<http://www.w3.org/2001/XMLSchema#>)
 Prefix(core:=<http://purl.obolibrary.org/obo/uberon/core#>)
-Prefix(foaf:=<http://xmlns.com/foaf/0.1/>)
 Prefix(pato:=<http://purl.obolibrary.org/obo/pato#>)
 Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
-Prefix(chebi:=<http://purl.obolibrary.org/obo/chebi#2>)
+Prefix(chebi:=<http://purl.obolibrary.org/obo/chebi/2>)
 Prefix(terms:=<http://purl.org/dc/terms/>)
-Prefix(chebi1:=<http://purl.obolibrary.org/obo/chebi#3>)
-Prefix(chebi2:=<http://purl.obolibrary.org/obo/chebi#1>)
+Prefix(chebi1:=<http://purl.obolibrary.org/obo/chebi/3>)
+Prefix(chebi2:=<http://purl.obolibrary.org/obo/chebi/1>)
 Prefix(terms3:=<http://www.geneontology.org/formats/oboInOwl#http://purl.org/dc/terms/>)
 Prefix(ubprop:=<http://purl.obolibrary.org/obo/ubprop#>)
 Prefix(subsets:=<http://purl.obolibrary.org/obo/ro/subsets#>)
@@ -22,10 +21,10 @@ Prefix(oboInOwl:=<http://www.geneontology.org/formats/oboInOwl#>)
 
 
 Ontology(<http://purl.obolibrary.org/obo/dron/imports/pato_import.owl>
-<http://purl.obolibrary.org/obo/dron/releases/2026-09-19/imports/pato_import.owl>
-Annotation(dc:source <http://purl.obolibrary.org/obo/pato/releases/2025-05-14/pato.owl>)
-Annotation(rdfs:comment "This version of DrOn is current through RxNorm version 20AA_260908F")
-Annotation(owl:versionInfo "2026-09-19")
+<http://purl.obolibrary.org/obo/dron/releases/2026-12-04/imports/pato_import.owl>
+Annotation(dc:source <http://purl.obolibrary.org/obo/pato/releases/2026-10-01/pato.owl>)
+Annotation(rdfs:comment "This version of DrOn is current through RxNorm version 20AA_261005F")
+Annotation(owl:versionInfo "2026-12-04")
 
 Declaration(Class(obo:PATO_0000001))
 Declaration(Class(obo:PATO_0000125))
@@ -37,6 +36,7 @@ Declaration(AnnotationProperty(dc:source))
 Declaration(AnnotationProperty(oboInOwl:SubsetProperty))
 Declaration(AnnotationProperty(oboInOwl:hasAlternativeId))
 Declaration(AnnotationProperty(oboInOwl:hasDbXref))
+Declaration(AnnotationProperty(oboInOwl:hasExactSynonym))
 Declaration(AnnotationProperty(oboInOwl:hasOBONamespace))
 Declaration(AnnotationProperty(oboInOwl:id))
 Declaration(AnnotationProperty(oboInOwl:inSubset))
@@ -62,13 +62,14 @@ SubAnnotationPropertyOf(pato:scalar_slim oboInOwl:SubsetProperty)
 #   Classes
 ############################
 
-# Class: obo:PATO_0000001 (quality)
+# Class: obo:PATO_0000001 (characteristic)
 
-AnnotationAssertion(Annotation(oboInOwl:hasDbXref "PATOC:GVG") obo:IAO_0000115 obo:PATO_0000001 "A dependent entity that inheres in a bearer by virtue of how the bearer is related to other entities")
+AnnotationAssertion(Annotation(oboInOwl:hasDbXref "https://github.com/pato-ontology/pato/issues/602") obo:IAO_0000115 obo:PATO_0000001 "The properties, attributes, or modifiers used to describe an entity or process or some aspect of an entity or process.")
 AnnotationAssertion(oboInOwl:hasAlternativeId obo:PATO_0000001 "PATO:0000072")
+AnnotationAssertion(Annotation(oboInOwl:hasDbXref "OBO:legacy") oboInOwl:hasExactSynonym obo:PATO_0000001 "quality")
 AnnotationAssertion(oboInOwl:hasOBONamespace obo:PATO_0000001 "quality")
 AnnotationAssertion(oboInOwl:id obo:PATO_0000001 "PATO:0000001")
-AnnotationAssertion(rdfs:label obo:PATO_0000001 "quality")
+AnnotationAssertion(rdfs:label obo:PATO_0000001 "characteristic")
 
 # Class: obo:PATO_0000125 (mass)
 
