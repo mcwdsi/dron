@@ -4,18 +4,21 @@ github_org: ufbmi
 repo: dron
 report_fail_on: None
 use_dosdps: FALSE
-gzip_main: TRUE
+workflows:
+  - docs
 export_formats:
-  - owl
-  - obo
-  - json
+  - format: owl
+    compressions: [none, gz]
+  - format: obo
+    compressions: [none, gz]
+  - format: json
+    compressions: [none, gz]
 release_artefacts: 
   - base
   - full
   - custom-dron-lite
 import_group:
   module_type: filter
-  mirror_max_time_download: 800
   annotation_properties:
     - rdfs:label
     - IAO:0000111
