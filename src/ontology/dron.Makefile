@@ -30,7 +30,7 @@ $(IMPORTDIR)/uo_import.owl: $(MIRRORDIR)/uo.owl $(UO_IMPORTSEED)
 # In essence we merge rxnorm, dron-ingredient, all imports and the edit file
 # (no NDC) and the run a regular full release.
 
-LITE_ARTEFACTS=$(COMPONENTSDIR)/dron-rxnorm.owl $(COMPONENTSDIR)/dron-ingredient.owl $(COMPONENTSDIR)/dron-obsolete.owl $(IMPORT_OWL_FILES)
+LITE_ARTEFACTS=$(COMPONENTSDIR)/dron-rxnorm.owl $(COMPONENTSDIR)/dron-ingredient.owl $(COMPONENTSDIR)/dron-obsolete.owl $(IMPORT_FILES)
 $(TMPDIR)/dron-edit_lite.owl: $(SRC) $(LITE_ARTEFACTS) | $(TMPDIR)/
 	$(ROBOT) remove --input $(SRC) --select imports \
 	merge $(patsubst %, -i %, $(LITE_ARTEFACTS)) --output $@.tmp.owl && mv $@.tmp.owl $@
@@ -59,7 +59,11 @@ $(TMPDIR)/dron.db: $(SCRIPTSDIR)/create-dron-tables.sql $(SCRIPTSDIR)/load-dron-
 	sqlite3 $@ < $(word 3,$^)
  
 # Load ChEBI into SQLite using LDTab.
-$(TMPDIR)/chebi.db: $(SCRIPTSDIR)/prefix.tsv $(TMPDIR)/mirror-chebi.owl $(SCRIPTSDIR)/collect-chebi-labels.sql | $(TMPDIR)/ldtab.jar
+# Mirrors are OWL Functional Syntax since ODK 1.7; LDTab needs RDF/XML.
+$(TMPDIR)/chebi-rdfxml.owl: $(MIRRORDIR)/chebi.owl | $(TMPDIR)
+	$(ROBOT) convert -i $< --format owl -o $@
+
+$(TMPDIR)/chebi.db: $(SCRIPTSDIR)/prefix.tsv $(TMPDIR)/chebi-rdfxml.owl $(SCRIPTSDIR)/collect-chebi-labels.sql | $(TMPDIR)/ldtab.jar
 	$(eval DB=$@)
 	rm -f $@
 	$(LDTAB) init $(DB) --table chebi
