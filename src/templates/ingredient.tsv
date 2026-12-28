@@ -501,6 +501,7 @@ CHEBI:149634	dehydroemetine	3142
 CHEBI:149773	dodecylbenzenesulfonic acid	1094060
 CHEBI:149836	tigecycline	384455
 CHEBI:150326	isomalt	1363717
+CHEBI:15343	acetaldehyde	1311137
 CHEBI:15347	acetone	178
 CHEBI:15354	choline	2449
 CHEBI:15355	acetylcholine	194
@@ -1239,6 +1240,7 @@ CHEBI:31439	crotamiton	21766
 CHEBI:31444	cyclacillin	2968
 CHEBI:31446	Cyclofenil	2983
 CHEBI:31448	cyclothiazide	22033
+CHEBI:31457	decanal	1484495
 CHEBI:31468	deslanoside	3248
 CHEBI:31485	Difluprednate	23043
 CHEBI:31515	domperidone	3626
@@ -1402,6 +1404,7 @@ CHEBI:3231	butamben	19861
 CHEBI:32315	zopiclone	40001
 CHEBI:32316	zotepine	40003
 CHEBI:32322	beta-Butoxyethyl nicotinate	235788
+CHEBI:32345	gamma-oryzanol	25608
 CHEBI:32352	p-Hydroxypropiophenone	133070
 CHEBI:3238	butenafine	47461
 CHEBI:32391	gamma-linolenate	618453
@@ -3064,6 +3067,7 @@ CHEBI:755661	upadacitinib	2196092
 CHEBI:755673	molidustat	2637535
 CHEBI:755674	vadadustat	2679296
 CHEBI:755682	abrocitinib	2591476
+CHEBI:755713	tavapadon	2754360
 CHEBI:755715	futibatinib	2628190
 CHEBI:755717	rilzabrutinib	2722398
 CHEBI:755720	sorbitan monolaurate	1363055
@@ -3294,6 +3298,7 @@ CHEBI:759202	zongertinib	2721604
 CHEBI:75922	nepafenac	298665
 CHEBI:759233	nerandomilast	2725523
 CHEBI:759262	sunvozertinib	2719226
+CHEBI:759277	zilurgisertib	2754647
 CHEBI:75955	copper(II) oxide	21837
 CHEBI:7596	nitroprusside	7476
 CHEBI:759626	vanzacaftor	2701431
@@ -4085,7 +4090,6 @@ DRON:00014907	monoethyl fumarate	52882
 DRON:00014929	ferrous phosphate	107056
 DRON:00014976	flupirtine	25193
 DRON:00014984	fumitory extract	236156
-DRON:00014988	gamma-oryzanol	25608
 DRON:00015028	glicofosfopeptical	236463
 DRON:00015031	shark cartilage extract	81782
 DRON:00015036	heparinoids	5228
@@ -6856,3 +6860,7 @@ DRON:01096789	hypromellose 2208 (1500 MPA.S)	2395758
 DRON:01098986	C9-11 pareth-8	1424458
 DRON:01101652	hydrogenated rapeseed oil	1440247
 DRON:01103944	polyquaternium-7 (76-24 acrylamide-dadmac; 120 kD)	1314324
+DRON:01105825	orange oil, distilled	1606472
+DRON:01105826	caprylaldehyde	2396755
+DRON:01105827	Akkermansia muciniphila	2729260
+DRON:01105828	Neosetophoma cerealis	2754836
