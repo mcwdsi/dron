@@ -183,7 +183,6 @@ Declaration(Class(<http://purl.obolibrary.org/obo/DRON_00000061>))
 Declaration(Class(<http://purl.obolibrary.org/obo/DRON_00000062>))
 Declaration(Class(<http://purl.obolibrary.org/obo/DRON_00000063>))
 Declaration(Class(<http://purl.obolibrary.org/obo/DRON_00000064>))
-Declaration(Class(<http://purl.obolibrary.org/obo/DRON_00000065>))
 Declaration(Class(<http://purl.obolibrary.org/obo/DRON_00000066>))
 Declaration(Class(<http://purl.obolibrary.org/obo/DRON_00000067>))
 Declaration(Class(<http://purl.obolibrary.org/obo/DRON_00000068>))
@@ -349,7 +348,7 @@ AnnotationAssertion(rdfs:label <http://www.geneontology.org/formats/oboInOwl#has
 
 AnnotationAssertion(rdfs:label <http://www.geneontology.org/formats/oboInOwl#hasDbXref> "database_cross_reference")
 
-# Annotation Property: <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> (has exact synonym)
+# Annotation Property: <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> (has_exact_synonym)
 
 AnnotationAssertion(rdfs:label <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "has_exact_synonym")
 
@@ -398,7 +397,7 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000114> <http://purl.ob
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/RO_0001900> <http://purl.obolibrary.org/obo/RO_0000052> <http://purl.obolibrary.org/obo/RO_0001901>)
 
-# Object Property: <http://purl.obolibrary.org/obo/RO_0000053> (has characteristic)
+# Object Property: <http://purl.obolibrary.org/obo/RO_0000053> (is bearer of)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/RO_0001900> <http://purl.obolibrary.org/obo/RO_0000053> <http://purl.obolibrary.org/obo/RO_0001901>)
 
@@ -729,8 +728,6 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.ob
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000117> <http://purl.obolibrary.org/obo/DRON_00000033> "William R. Hogan"@en)
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000118> <http://purl.obolibrary.org/obo/DRON_00000033> "anti-malarial"@en)
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000118> <http://purl.obolibrary.org/obo/DRON_00000033> "anti-malarial indication"@en)
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/DRON_00000033> "anti-malarial function"@en)
-SubClassOf(<http://purl.obolibrary.org/obo/DRON_00000033> <http://purl.obolibrary.org/obo/DRON_00000032>)
 
 # Class: <http://purl.obolibrary.org/obo/DRON_00000034> (anti-hypertensive function)
 
@@ -738,8 +735,6 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000111> <http://purl.ob
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/DRON_00000034> "a therapeutic function of a drug product that is realized by administration of the drug product resulting in a decrease of systemic arterial pressure"@en)
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000117> <http://purl.obolibrary.org/obo/DRON_00000034> "Tim Modzelewski")
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000118> <http://purl.obolibrary.org/obo/DRON_00000034> "anti-hypertensive"@en)
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/DRON_00000034> "anti-hypertensive function"@en)
-SubClassOf(<http://purl.obolibrary.org/obo/DRON_00000034> <http://purl.obolibrary.org/obo/DRON_00000032>)
 
 # Class: <http://purl.obolibrary.org/obo/DRON_00000035> (analgesic function)
 
@@ -755,8 +750,6 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000117> <http://purl.ob
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000117> <http://purl.obolibrary.org/obo/DRON_00000035> "Tim Modzelewski"@en)
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000117> <http://purl.obolibrary.org/obo/DRON_00000035> "William R. Hogan"@en)
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000118> <http://purl.obolibrary.org/obo/DRON_00000035> "analgesic"@en)
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/DRON_00000035> "analgesic function"@en)
-SubClassOf(<http://purl.obolibrary.org/obo/DRON_00000035> <http://purl.obolibrary.org/obo/DRON_00000032>)
 
 # Class: <http://purl.obolibrary.org/obo/DRON_00000036> (function-inhibiting mu receptor binding disposition)
 
@@ -773,8 +766,6 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000117> <http://purl.ob
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000117> <http://purl.obolibrary.org/obo/DRON_00000036> "William R. Hogan"@en)
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000118> <http://purl.obolibrary.org/obo/DRON_00000036> "mu antagonist"@en)
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000118> <http://purl.obolibrary.org/obo/DRON_00000036> "mu inhibitor"@en)
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/DRON_00000036> "function-inhibiting mu receptor binding disposition"@en)
-SubClassOf(<http://purl.obolibrary.org/obo/DRON_00000036> <http://purl.obolibrary.org/obo/BFO_0000016>)
 
 # Class: <http://purl.obolibrary.org/obo/DRON_00000037> (function-activating mu receptor binding disposition)
 
@@ -790,8 +781,6 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000117> <http://purl.ob
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000117> <http://purl.obolibrary.org/obo/DRON_00000037> "Tim Modzelewski"@en)
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000117> <http://purl.obolibrary.org/obo/DRON_00000037> "William R. Hogan"@en)
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000118> <http://purl.obolibrary.org/obo/DRON_00000037> "mu agonist"@en)
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/DRON_00000037> "function-activating mu receptor binding disposition"@en)
-SubClassOf(<http://purl.obolibrary.org/obo/DRON_00000037> <http://purl.obolibrary.org/obo/BFO_0000016>)
 
 # Class: <http://purl.obolibrary.org/obo/DRON_00000038> (function-inhibiting delta receptor binding disposition)
 
@@ -808,8 +797,6 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000117> <http://purl.ob
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000117> <http://purl.obolibrary.org/obo/DRON_00000038> "William R. Hogan"@en)
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000118> <http://purl.obolibrary.org/obo/DRON_00000038> "delta antagonist"@en)
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000118> <http://purl.obolibrary.org/obo/DRON_00000038> "delta inhibitor"@en)
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/DRON_00000038> "function-inhibiting delta receptor binding disposition"@en)
-SubClassOf(<http://purl.obolibrary.org/obo/DRON_00000038> <http://purl.obolibrary.org/obo/BFO_0000016>)
 
 # Class: <http://purl.obolibrary.org/obo/DRON_00000039> (function-activating delta receptor binding disposition)
 
@@ -825,8 +812,6 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000117> <http://purl.ob
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000117> <http://purl.obolibrary.org/obo/DRON_00000039> "Tim Modzelewski"@en)
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000117> <http://purl.obolibrary.org/obo/DRON_00000039> "William R. Hogan"@en)
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000118> <http://purl.obolibrary.org/obo/DRON_00000039> "delta agonist"@en)
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/DRON_00000039> "function-activating delta receptor binding disposition"@en)
-SubClassOf(<http://purl.obolibrary.org/obo/DRON_00000039> <http://purl.obolibrary.org/obo/BFO_0000016>)
 
 # Class: <http://purl.obolibrary.org/obo/DRON_00000040> (function-inhibiting kappa receptor binding disposition)
 
@@ -843,8 +828,6 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000117> <http://purl.ob
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000117> <http://purl.obolibrary.org/obo/DRON_00000040> "William R. Hogan"@en)
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000118> <http://purl.obolibrary.org/obo/DRON_00000040> "kappa antagonist"@en)
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000118> <http://purl.obolibrary.org/obo/DRON_00000040> "kappa inhibitor"@en)
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/DRON_00000040> "function-inhibiting kappa receptor binding disposition"@en)
-SubClassOf(<http://purl.obolibrary.org/obo/DRON_00000040> <http://purl.obolibrary.org/obo/BFO_0000016>)
 
 # Class: <http://purl.obolibrary.org/obo/DRON_00000041> (function-activating kappa receptor binding disposition)
 
@@ -860,8 +843,6 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000117> <http://purl.ob
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000117> <http://purl.obolibrary.org/obo/DRON_00000041> "Tim Modzelewski"@en)
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000117> <http://purl.obolibrary.org/obo/DRON_00000041> "William R. Hogan"@en)
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000118> <http://purl.obolibrary.org/obo/DRON_00000041> "kappa agonist"@en)
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/DRON_00000041> "function-activating kappa receptor binding disposition"@en)
-SubClassOf(<http://purl.obolibrary.org/obo/DRON_00000041> <http://purl.obolibrary.org/obo/BFO_0000016>)
 
 # Class: <http://purl.obolibrary.org/obo/DRON_00000042> (administration coating excipient)
 
@@ -1071,84 +1052,60 @@ SubClassOf(<http://purl.obolibrary.org/obo/DRON_00000058> <http://purl.obolibrar
 # Class: <http://purl.obolibrary.org/obo/DRON_00000059> (function-inhibiting sodium-chloride cotransporter binding disposition)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000111> <http://purl.obolibrary.org/obo/DRON_00000059> "function-inhibiting sodium-chloride cotransporter binding disposition"@en)
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/DRON_00000059> "function-inhibiting sodium-chloride cotransporter binding disposition"@en)
-SubClassOf(<http://purl.obolibrary.org/obo/DRON_00000059> <http://purl.obolibrary.org/obo/BFO_0000016>)
 
 # Class: <http://purl.obolibrary.org/obo/DRON_00000060> (function-inhibiting glucocorticoid steroid receptor binding disposition)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/DRON_00000060> "A disposition to bind to a glucocorticoid steroid receptor in such a way as to prevent the realization of the function of the receptor."@en)
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000117> <http://purl.obolibrary.org/obo/DRON_00000060> "ciara lusnia"@en)
 AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/DRON_00000060> "This is the mechanism of action for all common corticosteroids such as prednisone, hydrocortisone, etc."@en)
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/DRON_00000060> "function-inhibiting glucocorticoid steroid receptor binding disposition"@en)
-SubClassOf(<http://purl.obolibrary.org/obo/DRON_00000060> <http://purl.obolibrary.org/obo/BFO_0000016>)
 
 # Class: <http://purl.obolibrary.org/obo/DRON_00000061> (function-activating beta2-adrenergic receptor binding disposition)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/DRON_00000061> "A disposition to bind to a beta2-adrenergic receptor in such a way as to activate the realization of the function of the receptor.")
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000117> <http://purl.obolibrary.org/obo/DRON_00000061> "ciara lusnia")
 AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/DRON_00000061> "This is a mechanism of action for many bronchodilator drugs.")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/DRON_00000061> "function-activating beta2-adrenergic receptor binding disposition"@en)
-SubClassOf(<http://purl.obolibrary.org/obo/DRON_00000061> <http://purl.obolibrary.org/obo/BFO_0000016>)
 
 # Class: <http://purl.obolibrary.org/obo/DRON_00000062> (function-inhibiting 5-lipoxygenase binding disposition)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/DRON_00000062> "A disposition to bind to a 5-lipoxygenase enzyme in such a way to inhibit the realization of the function of the enzyme."@en)
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000117> <http://purl.obolibrary.org/obo/DRON_00000062> "ciara lusnia"@en)
 AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/DRON_00000062> "This is a mechanism of action for many leukotriene modifier drugs."@en)
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/DRON_00000062> "function-inhibiting 5-lipoxygenase binding disposition"@en)
-SubClassOf(<http://purl.obolibrary.org/obo/DRON_00000062> <http://purl.obolibrary.org/obo/BFO_0000016>)
 
 # Class: <http://purl.obolibrary.org/obo/DRON_00000063> (non-activating competitive cysteinyl-leukotriene type 1 receptor binding disposition)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/DRON_00000063> "A disposition to bind to a cysteinyl-leukotriene type 1 receptor in such a way to compete with the realization of the function of the receptor.")
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000117> <http://purl.obolibrary.org/obo/DRON_00000063> "ciara lusnia")
 AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/DRON_00000063> "This is a mechanism of action for many leukotriene modifiers.")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/DRON_00000063> "non-activating competitive cysteinyl-leukotriene type 1 receptor binding disposition"@en)
-SubClassOf(<http://purl.obolibrary.org/obo/DRON_00000063> <http://purl.obolibrary.org/obo/BFO_0000016>)
 
 # Class: <http://purl.obolibrary.org/obo/DRON_00000064> (function-activating alpha1A-adrenergic receptor binding disposition)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/DRON_00000064> "A disposition to bind to an alpha1A-adrenergic receptor in such a way to activate the realization of the function of the receptor.")
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000117> <http://purl.obolibrary.org/obo/DRON_00000064> "ciara lusnia")
 AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/DRON_00000064> "This is a mechanism of action for many sympathomimetic amines.")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/DRON_00000064> "function-activating alpha1A-adrenergic receptor binding disposition"@en)
-SubClassOf(<http://purl.obolibrary.org/obo/DRON_00000064> <http://purl.obolibrary.org/obo/BFO_0000016>)
-
-# Class: <http://purl.obolibrary.org/obo/DRON_00000065> (non-activating competitive cysteinyl-leukotriene type 1 receptor binding disposition)
-
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/DRON_00000065> "non-activating competitive cysteinyl-leukotriene type 1 receptor binding disposition"@en)
-SubClassOf(<http://purl.obolibrary.org/obo/DRON_00000065> <http://purl.obolibrary.org/obo/DRON_00000064>)
 
 # Class: <http://purl.obolibrary.org/obo/DRON_00000066> (non-activating competitive muscarinic cholinergic receptors binding disposition)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/DRON_00000066> "A disposition to bind to a muscarinic cholinergic receptor in such a way to compete with the realization of the function of the receptor.")
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000117> <http://purl.obolibrary.org/obo/DRON_00000066> "ciara lusnia")
 AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/DRON_00000066> "This is a mechanism of action for many anticholinergic bronchodilators.")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/DRON_00000066> "non-activating competitive muscarinic cholinergic receptors binding disposition"@en)
-SubClassOf(<http://purl.obolibrary.org/obo/DRON_00000066> <http://purl.obolibrary.org/obo/BFO_0000016>)
 
 # Class: <http://purl.obolibrary.org/obo/DRON_00000067> (function-inhibiting corticosteroid binding disposition)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/DRON_00000067> "A disposition to bind to a corticosteroid receptor in such a way as to prevent the realization of the function of the receptor.")
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000117> <http://purl.obolibrary.org/obo/DRON_00000067> "ciara lusnia")
 AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/DRON_00000067> "This is a mechanism of action for many corticosteroids.")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/DRON_00000067> "function-inhibiting corticosteroid binding disposition"@en)
-SubClassOf(<http://purl.obolibrary.org/obo/DRON_00000067> <http://purl.obolibrary.org/obo/BFO_0000016>)
 
 # Class: <http://purl.obolibrary.org/obo/DRON_00000068> (non-activating competitive phosphodiesterase binding disposition)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/DRON_00000068> "A disposition to bind to a phosphodiesterase receptor in such a way as to compete with the realization of the function of the enzyme.")
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000117> <http://purl.obolibrary.org/obo/DRON_00000068> "ciara lusnia")
 AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/DRON_00000068> "This is a mechanism of action for many methylxanthines.")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/DRON_00000068> "non-activating competitive phosphodiesterase binding disposition"@en)
-SubClassOf(<http://purl.obolibrary.org/obo/DRON_00000068> <http://purl.obolibrary.org/obo/BFO_0000016>)
 
 # Class: <http://purl.obolibrary.org/obo/DRON_00000069> (function-inhibiting interleukin-5 binding disposition)
 
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/DRON_00000069> "A disposition to bind to a interleukin-5 receptor in such a way as to prevent the realization of the function of the receptor.")
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000117> <http://purl.obolibrary.org/obo/DRON_00000069> "ciara lusnia")
 AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/DRON_00000069> "This is a mechanism of action for many mepolizumab systemics.")
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/DRON_00000069> "function-inhibiting interleukin-5 binding disposition"@en)
 SubClassOf(<http://purl.obolibrary.org/obo/DRON_00000069> <http://purl.obolibrary.org/obo/BFO_0000016>)
 
 # Class: <http://purl.obolibrary.org/obo/DRON_00000070> (non-activating competitive type III and type IV phosphodiesterase binding disposition)
@@ -1156,8 +1113,6 @@ SubClassOf(<http://purl.obolibrary.org/obo/DRON_00000069> <http://purl.obolibrar
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/DRON_00000070> "A disposition to bind to a type III and type IV phosphodiesterase receptor in such a way as to compete with the realization of the function of the receptor."@en)
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000117> <http://purl.obolibrary.org/obo/DRON_00000070> "ciara lusnia"@en)
 AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/DRON_00000070> "This is a mechanism of action for many theophylline systemics."@en)
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/DRON_00000070> "non-activating competitive type III and type IV phosphodiesterase binding disposition"@en)
-SubClassOf(<http://purl.obolibrary.org/obo/DRON_00000070> <http://purl.obolibrary.org/obo/BFO_0000016>)
 
 # Class: <http://purl.obolibrary.org/obo/DRON_00000071> (non-activating competitive adenosine A1 binding disposition)
 
@@ -1165,7 +1120,6 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.ob
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000117> <http://purl.obolibrary.org/obo/DRON_00000071> "ciara lusnia"@en)
 AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/DRON_00000071> "This is a mechanism of action for many CNS stimulants."@en)
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/DRON_00000071> "non-activating competitive adenosine A1 binding disposition"@en)
-SubClassOf(<http://purl.obolibrary.org/obo/DRON_00000071> <http://purl.obolibrary.org/obo/BFO_0000016>)
 
 # Class: <http://purl.obolibrary.org/obo/DRON_00000072> (function-activating GABA-A receptor binding disposition)
 
@@ -1173,8 +1127,6 @@ AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000111> <http://purl.ob
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000115> <http://purl.obolibrary.org/obo/DRON_00000072> "A dispostion of a molecule to bind a GABA-A receptor in the pocket formed at the junction of the alpha and gamma subunits of the receptor in such a way as to increase the flow of chloride anions through the channel in the receptor, ultimately resulting in enhanced activity of GABA binding to the GABA-A receptor."@en)
 AnnotationAssertion(<http://purl.obolibrary.org/obo/IAO_0000117> <http://purl.obolibrary.org/obo/DRON_00000072> "William R. Hogan"@en)
 AnnotationAssertion(rdfs:comment <http://purl.obolibrary.org/obo/DRON_00000072> "This is the mechanism of action of benzodiazepine drugs"@en)
-AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/DRON_00000072> "function-activating GABA-A receptor binding disposition"@en)
-SubClassOf(<http://purl.obolibrary.org/obo/DRON_00000072> <http://purl.obolibrary.org/obo/BFO_0000016>)
 
 # Class: <http://purl.obolibrary.org/obo/DRON_00000073> (hormone therapeutic function)
 
