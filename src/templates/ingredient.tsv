@@ -501,6 +501,7 @@ CHEBI:149634	dehydroemetine	3142
 CHEBI:149773	dodecylbenzenesulfonic acid	1094060
 CHEBI:149836	tigecycline	384455
 CHEBI:150326	isomalt	1363717
+CHEBI:15343	acetaldehyde	1311137
 CHEBI:15347	acetone	178
 CHEBI:15354	choline	2449
 CHEBI:15355	acetylcholine	194
@@ -1239,6 +1240,7 @@ CHEBI:31439	crotamiton	21766
 CHEBI:31444	cyclacillin	2968
 CHEBI:31446	Cyclofenil	2983
 CHEBI:31448	cyclothiazide	22033
+CHEBI:31457	decanal	1484495
 CHEBI:31468	deslanoside	3248
 CHEBI:31485	Difluprednate	23043
 CHEBI:31515	domperidone	3626
@@ -1402,6 +1404,7 @@ CHEBI:3231	butamben	19861
 CHEBI:32315	zopiclone	40001
 CHEBI:32316	zotepine	40003
 CHEBI:32322	beta-Butoxyethyl nicotinate	235788
+CHEBI:32345	gamma-oryzanol	25608
 CHEBI:32352	p-Hydroxypropiophenone	133070
 CHEBI:3238	butenafine	47461
 CHEBI:32391	gamma-linolenate	618453
@@ -2548,6 +2551,7 @@ CHEBI:747793	elafibranor	2684941
 CHEBI:7478	naratriptan	141366
 CHEBI:74789	9-aminoacridine	645
 CHEBI:747894	ceftiofur	1311521
+CHEBI:747899	centanafadine	2754996
 CHEBI:747901	zidesamtinib	2748283
 CHEBI:747921	isoproterenol	6054
 CHEBI:747932	racemethionine	9100
@@ -3064,6 +3068,7 @@ CHEBI:755661	upadacitinib	2196092
 CHEBI:755673	molidustat	2637535
 CHEBI:755674	vadadustat	2679296
 CHEBI:755682	abrocitinib	2591476
+CHEBI:755713	tavapadon	2754360
 CHEBI:755715	futibatinib	2628190
 CHEBI:755717	rilzabrutinib	2722398
 CHEBI:755720	sorbitan monolaurate	1363055
@@ -3180,6 +3185,7 @@ CHEBI:757063	odevixibat	2563966
 CHEBI:757065	daridorexant	2591497
 CHEBI:757077	deutivacaftor	2701430
 CHEBI:757082	olutasidenib	2623641
+CHEBI:757083	venglustat	2756677
 CHEBI:757090	solriamfetol	2121751
 CHEBI:757155	bimekizumab	2668041
 CHEBI:757176	cemiplimab	2058826
@@ -3269,6 +3275,7 @@ CHEBI:758155	imdevimab	2465249
 CHEBI:758164	cilgavimab	2587306
 CHEBI:758171	tixagevimab	2587300
 CHEBI:7582	nitrendipine	7441
+CHEBI:758216	giredestrant	2756650
 CHEBI:758219	mobocertinib	2570736
 CHEBI:758271	bamlanivimab	2463114
 CHEBI:758284	epcoritamab	2637392
@@ -3293,7 +3300,9 @@ CHEBI:759084	sevelamer	214824
 CHEBI:759202	zongertinib	2721604
 CHEBI:75922	nepafenac	298665
 CHEBI:759233	nerandomilast	2725523
+CHEBI:759236	pimicotinib	2756385
 CHEBI:759262	sunvozertinib	2719226
+CHEBI:759277	zilurgisertib	2754647
 CHEBI:75955	copper(II) oxide	21837
 CHEBI:7596	nitroprusside	7476
 CHEBI:759626	vanzacaftor	2701431
@@ -3307,7 +3316,9 @@ CHEBI:75988	teniposide	10362
 CHEBI:759894	papaveretum	7894
 CHEBI:759897	tulathromycin	1309314
 CHEBI:759904	clofezone	183877
+CHEBI:759941	neladalkib	2756696
 CHEBI:75998	trametinib	1425099
+CHEBI:759983	oveporexton	2756384
 CHEBI:759992	sevabertinib	2728187
 CHEBI:76004	dimethyl fumarate	1373478
 CHEBI:7601	nizatidine	42319
@@ -3320,6 +3331,7 @@ CHEBI:760498	tinzaparin	69646
 CHEBI:760524	glyceryl laurate	1311693
 CHEBI:760540	enlicitide	2747751
 CHEBI:76119	bumadizone	19847
+CHEBI:761231	asundexian	2756203
 CHEBI:76128	dexketoprofen	237162
 CHEBI:76133	droxicam	23687
 CHEBI:76136	firocoxib	473298
@@ -4085,7 +4097,6 @@ DRON:00014907	monoethyl fumarate	52882
 DRON:00014929	ferrous phosphate	107056
 DRON:00014976	flupirtine	25193
 DRON:00014984	fumitory extract	236156
-DRON:00014988	gamma-oryzanol	25608
 DRON:00015028	glicofosfopeptical	236463
 DRON:00015031	shark cartilage extract	81782
 DRON:00015036	heparinoids	5228
@@ -6856,3 +6867,11 @@ DRON:01096789	hypromellose 2208 (1500 MPA.S)	2395758
 DRON:01098986	C9-11 pareth-8	1424458
 DRON:01101652	hydrogenated rapeseed oil	1440247
 DRON:01103944	polyquaternium-7 (76-24 acrylamide-dadmac; 120 kD)	1314324
+DRON:01105825	orange oil, distilled	1606472
+DRON:01105826	caprylaldehyde	2396755
+DRON:01105827	Akkermansia muciniphila	2729260
+DRON:01105828	Neosetophoma cerealis	2754836
+DRON:01107517	apricot extract	1353891
+DRON:01107518	manuka oil	1355829
+DRON:01107519	styrene/isoprene/styrene block copolymer	2385109
+DRON:01107520	ethylcellulose aqueous dispersion type A	2609844
